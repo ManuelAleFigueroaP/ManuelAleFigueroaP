@@ -1,101 +1,87 @@
-# 👋 Hi, I'm Manuel Figueroa | Hola, soy Manuel Figueroa
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=210&section=header&text=Manuel%20Figueroa&fontSize=46&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20BI%20Engineer%20%7C%20Python%20%C2%B7%20SQL%20%C2%B7%20AWS%20%C2%B7%20GCP%20%C2%B7%20Power%20BI&descAlignY=62&descSize=16" width="100%" />
 
-🎓 Computer Engineering graduate from Chile / Egresado de Ingeniería en Informática en Chile  
-💻 Aspiring Full Stack Developer | Interested in Data Engineering, BI, and AI  
-📍 Chile
-
----
-
-## 🌟 About me | Sobre mí
-
-**EN:**  
-I'm a Computer Engineering graduate focused on building practical solutions with real impact.  
-I'm currently strengthening my skills in **Full Stack Development (Vue 3 + Node.js )** while also growing in **Data Engineering, Business Intelligence, and AI**.
-
-I enjoy working on projects related to:
-- Healthcare systems 🏥
-- Education platforms 📚
-- Data and analytics 📊
-- Web applications for local businesses 🌐
-
-**ES:**  
-Soy egresado de Ingeniería en Informática, enfocado en crear soluciones prácticas con impacto real.  
-Actualmente estoy fortaleciendo mis habilidades en **desarrollo Full Stack (ue 3 + Node.js)** y creciendo en **Ingeniería de Datos, Inteligencia de Negocios e IA**.
-
-Me interesa trabajar en proyectos relacionados con:
-- Sistemas de salud 🏥
-- Plataformas educativas 📚
-- Datos y analítica 📊
-- Aplicaciones web para negocios locales 🌐
+  <p>
+    <a href="https://www.linkedin.com/in/manuel-alejandro-figueroa-puentes-0a4191184/">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:tu.correo@ejemplo.com">
+      <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+    </a>
+    <img src="https://img.shields.io/badge/English-TOEIC%20880%20(B2%2B%2FC1)-0F172A?style=for-the-badge" alt="TOEIC 880" />
+    <img src="https://img.shields.io/badge/Chile-Remote%20Ready-059669?style=for-the-badge" alt="Remote Ready" />
+  </p>
+</div>
 
 ---
 
-## 🚀 Tech Stack | Tecnologías
+## About Me
 
-### Languages | Lenguajes
-- Python
-- SQL
-- JavaScript / TypeScript
-- C#
+Computer Engineer focused on **Data Engineering & Business Intelligence**, building automated cloud pipelines, scalable data models, and analytics solutions with real business impact.
 
-### Frontend
-- React
-- Vue 3 
-- Tailwind CSS
-
-### Backend
-- Node.js / Express
-- FastApi
-- REST APIs
-
-### Data / BI
-- ETL
-- BigQuery
-- Google Cloud Platform (GCP)
-- Power BI, Looker
-- Data modeling / Modelado de datos
-- KPI analysis / Análisis de KPI
+- **Production Data Experience:** Migrated **42,000+ patients** and **1.5M+ clinical observations** to **Google Cloud Healthcare API (HL7 FHIR)** using Python and TypeScript, implementing automated schema validation and error handling.
+- **Flagship Build:** Architecting an End-to-End **AWS Medallion Lakehouse** (`S3` → `Parquet / Entity Resolution` → `Athena Star Schema` → `Power BI`) tracking daily historical pricing across major Chilean retail chains.
+- **Operational & Full-Stack Edge:** Hands-on background in IT infrastructure, internal systems (`Python / Flask`, `Vue 3 / Node.js`), and production troubleshooting.
 
 ---
 
-## 📌 Current Focus | Enfoque actual
+## Certifications & Credentials
 
-- ✅ Building a stronger **Full Stack portfolio**
-- ✅ Improving **Vue3 + Node.js** skills
-- ✅ Growing in **Data Engineering / BI / AI**
-- ✅ Learning software architecture and best practices
-- ✅ Preparing for junior opportunities in tech
-
----
-
-## 🧠 Featured Projects | Proyectos destacados
-
-
-### 1) 🏥 Medical / Healthcare System (SPA) *(Practice / mockup / prototype)*
-**EN:** SPA-oriented healthcare management system concept focused on patient records and professional workflows.  
-**ES:** Concepto de sistema de gestión médica orientado a SPA, centrado en fichas clínicas y flujos de trabajo de profesionales.
-
-- Tech: Vue, TypeScript, Tailwind, APIs, Node.js
+| Credential | Issuer | Status |
+| :--- | :--- | :--- |
+| **Microsoft Certified: Azure Data Fundamentals (DP-900)** | Microsoft | Certified |
+| **AWS re/Start Cloud Program** | Amazon Web Services | Completed |
+| **TOEIC Listening & Reading — 880 pts (B2+/C1)** | ETS | Certified |
+| **AWS Certified Data Engineer – Associate (DEA-C01)** | Amazon Web Services | In Progress |
 
 ---
 
-### 2) 📊 Big Data Project (NYC Taxi Data on GCP)
-**EN:** University project using GCP for batch processing and analysis of NYC taxi data (2022–2024), including ETL and data preparation for analytics.  
-**ES:** Proyecto universitario en GCP para procesamiento batch y análisis de datos de taxis de Nueva York (2022–2024), incluyendo ETL y preparación de datos para analítica.
+## Tech Stack
 
-- Tech: GCP, BigQuery, Dataprep, SQL, Looker
+**Data Engineering & Cloud**  
+![AWS](https://img.shields.io/badge/AWS_(S3_·_Glue_·_Athena_·_Lambda)-232F3E?style=for-the-badge&labelColor=FF9900)
+![GCP](https://img.shields.io/badge/GCP_(BigQuery_·_Healthcare_API)-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
+**Languages & Data Processing**  
+![Python](https://img.shields.io/badge/Python_(Pandas_·_PySpark_·_Boto3)-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL_(PostgreSQL_·_PL%2FSQL_·_T--SQL)-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-## 🤝 Connect with me | Conecta conmigo
+**BI, Analytics & Modeling**  
+![Power BI](https://img.shields.io/badge/Power_BI_(DAX_·_Power_Query)-F2C811?style=for-the-badge&logoColor=black)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Dimensional Modeling](https://img.shields.io/badge/Star_Schema_%26_Medallion-0F172A?style=for-the-badge)
 
-- 💼 LinkedIn: [manuel-alejandro-figueroa-puentes](https://www.linkedin.com/in/manuel-alejandro-figueroa-puentes-0a4191184/)
-- 💻 GitHub: [ManuelAleFigueroaP](https://github.com/ManuelAleFigueroaP)
-
-
+**Full-Stack & Internal Tools**  
+![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ---
 
-## ✨ Personal Note | Nota personal
+## Featured Projects
 
-**EN:** I'm constantly learning and improving. I'm especially motivated by projects that combine technology with real user needs.  
-**ES:** Estoy en constante aprendizaje y mejora. Me motivan especialmente los proyectos que combinan tecnología con necesidades reales de usuarios.
+| Project | Architecture & Impact | Stack |
+| :--- | :--- | :--- |
+| **Chilean Retail Inflation Lakehouse** *(Active)* | Automated daily ingestion of supermarket JSON endpoints into an **AWS Medallion Architecture** (`S3 Bronze` → `Parquet + NLP Entity Resolution Silver` → `Athena Star Schema Gold`) powering a Power BI inflation & promo tracker. | `Python` `Scrapling` `AWS S3` `Glue` `Athena` `Power BI` `GitHub Actions` |
+| **Clinical Data Migration (HL7 FHIR)** | Production ETL pipelines for migrating **42k+ patients & 1.5M+ clinical observations** into GCP Healthcare API with schema normalization and quality checks. | `Python` `TypeScript` `GCP Healthcare API` `HL7 FHIR` |
+| **NYC Taxi Big Data Pipeline (2022–2024)** | Batch processing and analytical modeling of multi-year NYC taxi datasets on Google Cloud, from raw ingestion to BI reporting. | `GCP` `BigQuery` `Dataprep` `SQL` `Looker` |
+| **Data School — Academic BI Platform** | End-to-end academic management system with relational modeling, advanced SQL queries, and interactive KPI dashboards. | `PostgreSQL` `SQL` `Looker Studio` |
+
+> *Tip: Once your repositories are public, turn each project name above into a clickable link (`[Project Name](https://github.com/ManuelAleFigueroaP/repo-name)`).*
+
+---
+
+## Current Focus
+
+- Building and documenting the **AWS Retail Medallion Lakehouse** (target: 300k+ daily historical price records).
+- Completing hands-on AWS Skill Builder labs and preparing for **AWS Certified Data Engineer – Associate (DEA-C01)**.
+- Open to **100% Remote** roles across Chile & Latam as **Data Engineer**, **Analytics Engineer**, or **BI Developer**.
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=95&section=footer" width="100%" />
+</div>
