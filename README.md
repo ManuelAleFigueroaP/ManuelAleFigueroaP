@@ -5,7 +5,7 @@
     <a href="https://www.linkedin.com/in/manuel-alejandro-figueroa-puentes-0a4191184/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:tu.correo@ejemplo.com">
+    <a href="mailto:manu.figueroa.678@gmail.com">
       <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
     </a>
     <img src="https://img.shields.io/badge/English-TOEIC%20880%20(B2%2B%2FC1)-0F172A?style=for-the-badge" alt="TOEIC 880" />
@@ -17,11 +17,11 @@
 
 ## About Me
 
-Computer Engineer focused on **Data Engineering & Business Intelligence**, building automated cloud pipelines, scalable data models, and analytics solutions with real business impact.
+Computer Engineer focused on **Data Engineering & Business Intelligence**, building automated cloud pipelines, scalable data models, and AI-assisted applications with real-world impact.
 
 - **Production Data Experience:** Migrated **42,000+ patients** and **1.5M+ clinical observations** to **Google Cloud Healthcare API (HL7 FHIR)** using Python and TypeScript, implementing automated schema validation and error handling.
 - **Flagship Build:** Architecting an End-to-End **AWS Medallion Lakehouse** (`S3` → `Parquet / Entity Resolution` → `Athena Star Schema` → `Power BI`) tracking daily historical pricing across major Chilean retail chains.
-- **Operational & Full-Stack Edge:** Hands-on background in IT infrastructure, internal systems (`Python / Flask`, `Vue 3 / Node.js`), and production troubleshooting.
+- **Applied AI & Full-Stack Edge:** Hands-on background in IT infrastructure, internal systems, and cost-efficient AI web apps (such as multimodal PWAs running on Cloudflare Workers AI's free inference tier).
 
 ---
 
@@ -54,7 +54,8 @@ Computer Engineer focused on **Data Engineering & Business Intelligence**, build
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
 ![Dimensional Modeling](https://img.shields.io/badge/Star_Schema_%26_Medallion-0F172A?style=for-the-badge)
 
-**Full-Stack & Internal Tools**  
+**Applied AI, Full-Stack & Internal Tools**  
+![Cloudflare Workers AI](https://img.shields.io/badge/Cloudflare_Workers_AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Vue 3](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -69,10 +70,9 @@ Computer Engineer focused on **Data Engineering & Business Intelligence**, build
 | :--- | :--- | :--- |
 | **Chilean Retail Inflation Lakehouse** *(Active)* | Automated daily ingestion of supermarket JSON endpoints into an **AWS Medallion Architecture** (`S3 Bronze` → `Parquet + NLP Entity Resolution Silver` → `Athena Star Schema Gold`) powering a Power BI inflation & promo tracker. | `Python` `Scrapling` `AWS S3` `Glue` `Athena` `Power BI` `GitHub Actions` |
 | **Clinical Data Migration (HL7 FHIR)** | Production ETL pipelines for migrating **42k+ patients & 1.5M+ clinical observations** into GCP Healthcare API with schema normalization and quality checks. | `Python` `TypeScript` `GCP Healthcare API` `HL7 FHIR` |
+| **Nutriapp — AI Nutrition & Caloric Deficit PWA** *(Private)* | Installable cross-platform PWA (mobile & desktop) tracking real caloric deficits with sub-second meal logging via food photos, LatAm nutrition labels, text prompts, 1-tap favorites, and shared meals—engineered at **$0 inference cost** using Cloudflare Workers AI (10k free Neurons/day tier). | `PWA` `Cloudflare Workers AI` `Multimodal AI` `FinOps` |
 | **NYC Taxi Big Data Pipeline (2022–2024)** | Batch processing and analytical modeling of multi-year NYC taxi datasets on Google Cloud, from raw ingestion to BI reporting. | `GCP` `BigQuery` `Dataprep` `SQL` `Looker` |
 | **Data School — Academic BI Platform** | End-to-end academic management system with relational modeling, advanced SQL queries, and interactive KPI dashboards. | `PostgreSQL` `SQL` `Looker Studio` |
-
-> *Tip: Once your repositories are public, turn each project name above into a clickable link (`[Project Name](https://github.com/ManuelAleFigueroaP/repo-name)`).*
 
 ---
 
